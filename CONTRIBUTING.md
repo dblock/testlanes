@@ -4,7 +4,7 @@ Read [Design](DESIGN.md) and [Automated Contributor Instructions](AGENTS.md) bef
 
 ## Setup and Validation
 
-Use Node.js `26.13.1` from `.nvmrc` and npm for development. The package supports Node.js 22.12 or newer. Documentation spelling tools require Node.js 22.18 or newer, so run lint on the development version. Verify and prefer current stable releases when selecting or updating dependencies, tools, and GitHub Actions, while keeping the package runtime floor separate from development tool requirements.
+Use Node.js `26.14.0` from `.nvmrc` and npm for development. The package supports Node.js 22.12 or newer. Documentation spelling tools require Node.js 22.18 or newer, so run lint on the development version. Verify and prefer current stable releases when selecting or updating dependencies, tools, and GitHub Actions, while keeping the package runtime floor separate from development tool requirements.
 
 ```sh
 npm ci

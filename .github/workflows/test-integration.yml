@@ -84,11 +84,11 @@ jobs:
       timeout-minutes: 15
       max-parallel: 1
       fail-fast: true
-      install-node-version: '26.13.1'
-      node-version: '24.22.3'
+      install-node-version: '26.14.0'
+      node-version: '24.23.0'
       working-directory: fixtures/${{ matrix.entry.framework }}
       install-command: npm ci --prefix ../.. && npm ci
-      setup: test "$(uname -s)" = "${{ matrix.entry.kernel }}" && test "$(node --version)" = v24.22.3
+      setup: test "$(uname -s)" = "${{ matrix.entry.kernel }}" && test "$(node --version)" = v24.23.0
       group-by: filesize
       shards: 2
       pattern: ${{ matrix.entry.pattern }}
