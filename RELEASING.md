@@ -74,4 +74,4 @@ From this repository's checkout, with Node.js 26 and npm 12:
 
 ## Recovery
 
-A dispatch is not proof of publication. Before retrying a failed or ambiguous run, inspect the registry, the remote tag and `master`, the GitHub Release, and the run's retained artifacts, and complete only what is missing; see npm-package-release's [recovery guide](https://github.com/dblock/npm-package-release/blob/v0.4.0/docs/recovery.md). Never republish a version or move a release tag.
+A dispatch is not proof of publication. Before retrying a failed or ambiguous run, inspect the registry, the remote tag and `master`, the GitHub Release, and the run's retained artifacts, and complete only what is missing; see npm-package-release's [recovery guide](https://github.com/dblock/npm-package-release/blob/v0.6.0/docs/recovery.md). Never republish a version or move a release tag.
