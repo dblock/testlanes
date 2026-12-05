@@ -90,7 +90,7 @@ jobs:
       matrix: ${{ steps.plan.outputs.matrix }}
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
       - run: npm ci
       - id: plan
         uses: dblock/testlanes@v0.3.0
@@ -106,7 +106,7 @@ jobs:
         entry: ${{ fromJSON(needs.plan.outputs.matrix) }}
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
       - run: npm ci
       - env:
           FILES: ${{ join(matrix.entry.files, ' ') }}
