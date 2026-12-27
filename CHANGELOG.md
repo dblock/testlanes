@@ -2,6 +2,7 @@
 
 ## 0.3.1 (Next)
 
+- [#31](https://github.com/dblock/testlanes/pull/31): Pin GitHub Actions to commit SHAs, and have Dependabot update npm-package-release and its release workflow in one pull request - [@dblock](https://github.com/dblock).
 - Your contribution here.
 
 ## 0.3.0 (2026/11/27)
